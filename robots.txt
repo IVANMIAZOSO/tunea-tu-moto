@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ivanmiazoso.github.io/tunea-tu-moto/sitemap.xml

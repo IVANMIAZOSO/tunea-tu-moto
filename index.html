@@ -3,83 +3,98 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Personaliza tu moto online gratis: configurador de motos</title>
-<meta name="description" content="Configura tu moto deportiva gratis: carenado, depósito, decoración MotoGP con tu dorsal, llantas, escape y cúpula. Descarga la imagen y compártela.">
+<title>Tunea tu Honda CBR1000RR-R, Yamaha R1 o BMW S 1000 RR online gratis</title>
+<meta name="description" content="Tunea tu moto gratis con fotos reales: Honda CBR1000RR-R, Yamaha YZF-R1 o BMW S 1000 RR. Cambia colores, ambiente y logos (NEKO MOTORS, TURBOX…). Descarga y comparte.">
 <link rel="canonical" href="https://ivanmiazoso.github.io/tunea-tu-moto/">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="Personaliza tu moto online gratis: configurador de motos">
-<meta property="og:description" content="Configura tu moto deportiva gratis: carenado, depósito, decoración MotoGP con tu dorsal, llantas, escape y cúpula. Descarga la imagen y compártela.">
+<meta property="og:title" content="Tunea tu Honda CBR1000RR-R, Yamaha R1 o BMW S 1000 RR online gratis">
+<meta property="og:description" content="Tunea tu moto gratis con fotos reales: Honda CBR1000RR-R, Yamaha YZF-R1 o BMW S 1000 RR. Cambia colores, ambiente y logos (NEKO MOTORS, TURBOX…). Descarga y comparte.">
 <meta property="og:url" content="https://ivanmiazoso.github.io/tunea-tu-moto/">
 <meta property="og:image" content="https://ivanmiazoso.github.io/tunea-tu-moto/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b6bcb">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Tunea tu moto 🏍️", "url": "https://ivanmiazoso.github.io/tunea-tu-moto/", "description": "Configura tu moto deportiva gratis: carenado, depósito, decoración MotoGP con tu dorsal, llantas, escape y cúpula. Descarga la imagen y compártela.", "applicationCategory": "GameApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, sin registro."}}, {"@type": "Question", "name": "¿Puedo poner mi número?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, en el campo Dorsal (elige la decoración «Dorsal MotoGP»)."}}, {"@type": "Question", "name": "¿Cómo lo comparto?", "acceptedAnswer": {"@type": "Answer", "text": "Pulsa Compartir: el enlace guarda tu diseño."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Tunea tu moto 🏍️ con fotos reales", "url": "https://ivanmiazoso.github.io/tunea-tu-moto/", "description": "Tunea tu moto gratis con fotos reales: Honda CBR1000RR-R, Yamaha YZF-R1 o BMW S 1000 RR. Cambia colores, ambiente y logos (NEKO MOTORS, TURBOX…). Descarga y comparte.", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Son motos reales?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, fotos con licencia libre de Wikimedia Commons. Mira el autor y la licencia en los créditos."}}, {"@type": "Question", "name": "¿Puedo quitar el logo de Honda, Yamaha o BMW?", "acceptedAnswer": {"@type": "Answer", "text": "Puedes taparlo con una capa de texto o de pegatina y poner una marca inventada. El logo original puede asomar si no lo cubres."}}, {"@type": "Question", "name": "¿Cambia el color de todo?", "acceptedAnswer": {"@type": "Answer", "text": "Cambia el color del carenado con un tinte; llantas, cromados y piezas negras se quedan como en la foto."}}, {"@type": "Question", "name": "¿Es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, sin registro y desde el móvil."}}]}</script>
 <style>
-.cfg{display:grid;grid-template-columns:1.3fr 1fr;gap:1rem;align-items:start}
-@media(max-width:760px){.cfg{grid-template-columns:1fr}}
-.stage{position:sticky;top:.5rem;background:radial-gradient(circle at 50% 30%,#ffffff,#e9eef7);border:1px solid var(--line);border-radius:16px;padding:.6rem;z-index:2}
-@media(max-width:760px){.stage{top:0}}
-.stage svg{width:100%;height:auto;display:block}
+.pcfg{display:grid;grid-template-columns:1.35fr 1fr;gap:1rem;align-items:start}
+@media(max-width:800px){.pcfg{grid-template-columns:1fr}}
+.pstage{position:sticky;top:.4rem;background:#0f1522;border:1px solid var(--line);border-radius:16px;padding:.4rem;z-index:2;text-align:center}
+.pstage canvas{max-width:100%;max-height:58vh;width:auto;height:auto;border-radius:10px;touch-action:none;display:block;margin:0 auto;cursor:grab;background:#222}
+@media(max-width:800px){.pstage canvas{max-height:44vh}}
+.pstage .cr{font-size:.72rem;color:#aab4c8;margin:.35rem 0 0;line-height:1.25}.pstage .cr a{color:#cfe0ff}
 .opt{margin:0 0 1rem}.opt h3{font-size:1rem;margin:.2rem 0 .4rem}
 .sw{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
 .sw button{width:34px;height:34px;border-radius:50%;padding:0;border:3px solid #fff;box-shadow:0 0 0 1px #c9d0dc;cursor:pointer}
 .sw button.on{box-shadow:0 0 0 3px var(--brand)}
+.sw button.orig{background:conic-gradient(#d62828,#ffb703,#2a9d8f,#1d3557,#d62828);font-size:0}
 .sw input[type=color]{width:40px;height:36px;padding:0;border-radius:8px}
 .chips{display:flex;flex-wrap:wrap;gap:.4rem}.chips button{background:#eef2f8;color:var(--ink);padding:.45rem .8rem;border-radius:99px;font-weight:600}
 .chips button.on{background:var(--brand);color:#fff}
+.chips.models button{padding:.5rem .9rem}
 .tools{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}.tools button{padding:.6rem .9rem}
-.score{font-weight:800;text-align:center;margin:.3rem 0 0}
-</style><script>window.CFG={"options": [{"id": "body", "type": "color", "label": "Color del carenado", "palette": ["#d62828", "#1d3557", "#111111", "#f1f1f1", "#ffb703", "#2a9d8f", "#8338ec", "#ff6b9d", "#6c757d", "#00b4d8"]}, {"id": "tank", "type": "color", "label": "Color del depósito", "palette": ["#00b4d8", "#6c757d", "#ff6b9d", "#8338ec", "#2a9d8f", "#ffb703", "#f1f1f1", "#111111", "#1d3557", "#d62828"]}, {"id": "deco", "type": "variant", "label": "Decoración", "choices": [["dorsal", "Dorsal MotoGP"], ["ninguno", "Lisa"], ["franja", "Franja"], ["rayos", "Rayos"]]}, {"id": "acc", "type": "color", "label": "Color de la decoración", "palette": ["#ffffff", "#111111", "#ffd60a", "#e63946", "#06d6a0", "#3a86ff", "#ff006e", "#c0c0c0"]}, {"id": "rim", "type": "color", "label": "Llantas", "palette": ["#e63946", "#111111", "#d4af37", "#c0c0c0", "#ffffff", "#3a86ff", "#06d6a0"]}, {"id": "escape", "type": "variant", "label": "Escape", "choices": [["corto", "Corto"], ["alto", "Alto (racing)"], ["doble", "Doble"]]}, {"id": "exh", "type": "color", "label": "Color del escape", "palette": ["#c0c0c0", "#111111", "#b87333", "#4b5ea8"]}, {"id": "seat", "type": "color", "label": "Asiento", "palette": ["#222222", "#7f1d1d", "#8b5a2b", "#e5e5e5"]}, {"id": "glass", "type": "color", "label": "Cúpula", "palette": ["#9ad1ff", "#222831", "#ff9f1c", "#7c3aed"]}, {"id": "num", "type": "text", "label": "Dorsal", "def": "46", "max": 3}], "scoreLabel": "Nivel racing", "shareText": "Mira la moto que me he montado 🏍️💨", "file": "mi-moto"};</script>
+.layered{border:1px dashed #b9c4d8;border-radius:12px;padding:.7rem;background:#f8fafd}
+.layered .row{display:flex;gap:.5rem;align-items:center;margin:.4rem 0;flex-wrap:wrap}
+.layered .row label{margin:0;min-width:5.2rem;font-weight:600;font-size:.85rem}
+.layered input[type=range]{flex:1;min-width:120px;padding:0}
+.layered input[type=text]{flex:1;min-width:140px}
+.layered input[type=color]{width:44px;height:34px;padding:0}
+.emo button{font-size:1.3rem;padding:.2rem .45rem;background:#fff;border:1px solid var(--line);border-radius:10px}
+.credits li{font-size:.9rem;margin:.35rem 0}
+.tm{font-size:.8rem;color:var(--muted)}
+</style><script>window.PCFG={"models": [{"id": "cbr", "name": "Honda CBR1000RR-R", "photo": "photos/cbr.jpg", "mask": "photos/cbr-m.png", "sec": true, "layers": [{"text": "NEKO", "x": 0.468, "y": 0.724, "size": 0.05, "rot": 0, "color": "#111111", "bg": "#f1f1f1", "shape": "rect", "font": "impact"}, {"text": "RAYO", "x": 0.53, "y": 0.24, "size": 0.02, "rot": 0, "color": "#ffffff", "bg": "#111111", "shape": "pill", "font": "impact"}], "author": "Dije Soen", "lic": "CC BY-SA 4.0", "licurl": "https://creativecommons.org/licenses/by-sa/4.0", "page": "https://commons.wikimedia.org/wiki/File:CBR_1000_RR-R_SP_2020.jpg"}, {"id": "r1", "name": "Yamaha YZF-R1", "photo": "photos/r1.jpg", "mask": "photos/r1-m.png", "sec": false, "layers": [{"text": "TURBOX", "x": 0.52, "y": 0.3, "size": 0.036, "rot": 0, "color": "#ffffff", "bg": "", "shape": "rect", "font": "impact", "stroke": "#000000"}, {"text": "27", "x": 0.82, "y": 0.43, "size": 0.04, "rot": 0, "color": "#ffffff", "bg": "#111111", "shape": "circle", "font": "impact"}], "author": "Rainmaker47", "lic": "CC BY-SA 4.0", "licurl": "https://creativecommons.org/licenses/by-sa/4.0", "page": "https://commons.wikimedia.org/wiki/File:2015_Yamaha_YZF-R1_(OWV5)_01.JPG"}, {"id": "s1000", "name": "BMW S 1000 RR", "photo": "photos/s1000.jpg", "mask": "photos/s1000-m.png", "sec": false, "layers": [{"text": "R", "x": 0.556, "y": 0.459, "size": 0.034, "rot": 0, "color": "#ffffff", "bg": "#111111", "shape": "circle", "font": "impact"}, {"text": "NEKO", "x": 0.56, "y": 0.25, "size": 0.045, "rot": -6, "color": "#ffffff", "bg": "", "shape": "rect", "font": "impact", "stroke": "#000000"}], "author": "Ohgud.kibn7ewyu2", "lic": "CC BY-SA 4.0", "licurl": "https://creativecommons.org/licenses/by-sa/4.0", "page": "https://commons.wikimedia.org/wiki/File:BMW_MOTORRAD_S1000RR_at_50th_Tokyo_Motorcycle_Show_(2023).jpg"}], "palette": ["#d62828", "#1d3557", "#111111", "#f1f1f1", "#ffb703", "#2a9d8f", "#8338ec", "#ff6b9d", "#6c757d", "#00b4d8", "#7cb518", "#ff7b00"], "palette2": ["#f1f1f1", "#111111", "#d62828", "#1d3557", "#ffb703", "#00b4d8", "#8338ec", "#2a9d8f"], "ambients": [["orig", "Original"], ["atardecer", "Atardecer"], ["noche", "Noche"], ["byn", "Blanco y negro"], ["neon", "Neón"], ["vintage", "Vintage"], ["invierno", "Invierno"]], "brands": ["TURBOX", "NEKO MOTORS", "RAYO", "ZORRO", "KAIJU", "VOLTIX", "DRIFTA", "LOBO"], "emojis": ["🔥", "⚡", "🏁", "💀", "🐺", "🦊", "⭐", "🚀", "❤️", "👑", "🐱", "💥", "🏆", "😎"], "shareText": "Mira la moto que he tuneado 🏍️🔥", "file": "mi-moto-tuneada"};</script>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="logo" href="./">🏍️ Tunea tu Moto</a></div></header>
 <main class="wrap">
 <section class="hero">
-<span class="badge">Gratis · Sin registro · Comparte tu diseño</span>
-<h1>Tunea tu moto 🏍️</h1>
-<p class="lead">Crea la moto de tus sueños con los colores de tu piloto favorito y tu propio dorsal. Gratis y sin registro.</p>
+<span class="badge">Fotos reales · Gratis · Sin registro</span>
+<h1>Tunea tu moto 🏍️ con fotos reales</h1>
+<p class="lead">Honda CBR1000RR-R, Yamaha YZF-R1 o BMW S 1000 RR: cambia el color del carenado, pon tu dorsal y sustituye la marca por una inventada. Gratis y sin registro.</p>
 </section>
 <p id="gracias" class="note hidden">✅ ¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.</p>
 
-<section class="cfg">
-<div class="stage" id="stage"><svg viewBox="0 0 600 320" role="img" aria-label="Tu moto personalizada">
-<ellipse cx="300" cy="282" rx="240" ry="12" fill="#000" opacity=".18"/>
-<g><circle cx="140" cy="230" r="58" fill="#1b1b1b"/><circle cx="140" cy="230" r="44" data-part="rim" fill="#e63946"/><circle cx="140" cy="230" r="36" fill="#2b2b2b"/><circle cx="140" cy="230" r="10" data-part="rim" fill="#e63946"/></g>
-<g><circle cx="470" cy="230" r="58" fill="#1b1b1b"/><circle cx="470" cy="230" r="44" data-part="rim" fill="#e63946"/><circle cx="470" cy="230" r="36" fill="#2b2b2b"/><circle cx="470" cy="230" r="10" data-part="rim" fill="#e63946"/></g>
-<path d="M140 230 L250 190 L300 230" stroke="#555" stroke-width="10" fill="none"/>
-<path d="M470 230 L420 120" stroke="#888" stroke-width="12"/>
-<g data-g="escape" data-v="corto"><path d="M250 235 L330 228 L345 240 L255 248 Z" data-part="exh" fill="#c0c0c0"/></g>
-<g data-g="escape" data-v="alto"><path d="M260 200 L150 150 L140 165 L255 215 Z" data-part="exh" fill="#c0c0c0"/><ellipse cx="146" cy="157" rx="8" ry="10" fill="#333"/></g>
-<g data-g="escape" data-v="doble"><path d="M250 232 L120 215 L118 228 L250 244 Z" data-part="exh" fill="#c0c0c0"/><path d="M250 244 L120 234 L118 246 L250 256 Z" data-part="exh" fill="#c0c0c0"/></g>
-<path d="M200 150 Q260 115 340 118 L400 122 Q450 118 470 150 L440 205 L300 225 L230 205 Z" data-part="body" fill="#1d3557"/>
-<g data-g="deco" data-v="franja"><path d="M230 180 L445 160 L440 175 L235 196 Z" data-part="acc" fill="#ffffff"/></g>
-<g data-g="deco" data-v="dorsal"><ellipse cx="415" cy="170" rx="34" ry="26" fill="#fff"/><text x="415" y="181" font-size="30" font-family="Arial Black,Arial,sans-serif" text-anchor="middle" data-part="acc" fill="#111" data-text="num">46</text></g>
-<g data-g="deco" data-v="rayos"><path d="M260 150 L300 170 L285 175 L330 200 L280 182 L295 177 Z" data-part="acc" fill="#ffd60a"/></g>
-<path d="M270 125 Q320 95 380 108 L390 125 L290 135 Z" data-part="tank" fill="#e63946"/>
-<path d="M190 128 L265 126 L262 140 L195 145 Z" data-part="seat" fill="#222"/>
-<path d="M440 118 Q470 95 495 110 L470 140 Z" data-part="glass" fill="#9ad1ff" opacity=".85"/>
-<rect x="480" y="120" width="16" height="10" rx="3" fill="#fff8c4"/>
-</svg><p class="score" id="score"></p></div>
+<section class="pcfg">
+<div class="pstage"><canvas id="cv" width="1400" height="900" aria-label="Foto real editable de tu moto"></canvas><p class="cr" id="credit"></p></div>
 <div class="card" style="margin:0">
-<div id="controls"></div>
-<div class="tools"><button type="button" id="random">🎲 Aleatorio</button><button type="button" class="secondary" id="download">⬇️ Descargar PNG</button><button type="button" class="btn green" id="share">📤 Compartir</button></div>
+<div class="opt"><h3>1 · Elige el modelo real</h3><div class="chips models" id="models"></div></div>
+<div class="opt"><h3>2 · Color del carenado principal</h3><div class="sw" id="bodyBox"></div></div>
+<div class="opt" id="secBox"><h3>2b · Color secundario (detalles)</h3><div class="sw" id="secBox2"></div></div>
+<div class="opt"><h3>3 · Acabado</h3><div class="chips" id="fin"></div></div>
+<div class="opt"><h3>4 · Ambiente de la foto</h3><div class="chips" id="amb"></div></div>
+<div class="opt layered"><h3>5 · Logos, textos y pegatinas <small>(arrástralos sobre la foto)</small></h3>
+<p class="hint" style="margin:0 0 .4rem">Cambia el logo original por el que quieras: <strong>la capa ya viene con una marca inventada</strong>. Mueve con el dedo, estira el punto azul para cambiar tamaño y giro.</p>
+<div class="chips" id="layerChips"></div>
+<div id="layerEd">
+<div class="row"><label for="lt">Texto</label><input type="text" id="lt" maxlength="22"></div>
+<div class="row"><label for="lf">Fuente</label><select id="lf" style="flex:1"><option value="black">Negrita</option><option value="impact">Impact</option><option value="serif">Elegante</option><option value="mono">Máquina</option><option value="script">Manuscrita</option><option value="emoji">Emoji</option></select><label for="lc" style="min-width:auto">Color</label><input type="color" id="lc"></div>
+<div class="row"><label for="ls">Tamaño</label><input type="range" id="ls" min="10" max="300"></div>
+<div class="row"><label for="lr">Giro</label><input type="range" id="lr" min="-180" max="180"></div>
+<div class="row"><label><input type="checkbox" id="lbOn" style="width:auto"> Fondo</label><input type="color" id="lb" value="#111111"><select id="lsh" style="flex:1;max-width:9rem"><option value="rect">Rectángulo</option><option value="pill">Píldora</option><option value="circle">Círculo</option></select><label style="min-width:auto"><input type="checkbox" id="lso" style="width:auto"> Contorno</label></div>
+<div class="row"><button type="button" class="secondary" id="ldel">🗑️ Borrar capa</button></div>
+</div>
+<div class="row"><button type="button" id="addText">➕ Añadir texto</button></div>
+<p class="hint" style="margin:.2rem 0">Marcas inventadas (puedes escribir cualquiera):</p><div class="chips" id="brands"></div>
+<p class="hint" style="margin:.5rem 0 .2rem">Pegatinas:</p><div class="emo" id="emo"></div>
+</div>
+<div class="tools"><button type="button" id="random">🎲 Aleatorio</button><button type="button" class="secondary" id="reset">↺ Original</button><button type="button" class="secondary" id="download">⬇️ Descargar PNG</button><button type="button" class="btn green" id="share">📤 Compartir</button></div>
 <p class="hint">Tu diseño se guarda en el enlace: compártelo y tus amigos verán exactamente lo que has creado.</p>
 </div>
 </section>
-
+<p class="note">Fotos reales con licencia libre. El color se cambia con una máscara sobre la foto (es un tinte realista, no un repintado perfecto: los reflejos y los cromados no cambian). Las marcas que aparecen por defecto son <strong>inventadas</strong>; el logo original puede asomar si no lo cubres con una capa.</p>
 <div class="ad-slot" data-slot="top"></div>
 <section class="card"><h2>Inspírate en productos reales</h2><ul class="aff-list"><li><a data-amazon="casco moto integral">Cascos de moto →</a></li><li><a data-amazon="maqueta moto">Maquetas de motos →</a></li><li><a data-amazon="pegatinas moto">Vinilos para moto →</a></li><li><a data-amazon="guantes moto">Guantes de moto →</a></li></ul><p class="disclosure" data-amazon-disclosure>Enlaces a Amazon. Como afiliado de Amazon obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables.</p></section>
-<section class="card"><h2>Configurador de motos gratis</h2><p>Diseña tu <strong>moto personalizada</strong>: combina colores de carenado y depósito, ponle una decoración estilo MotoGP con tu dorsal, elige escape corto, alto o doble y el color de las llantas.</p><p>¿Réplica de tu piloto favorito? Prueba amarillo fluor con el 46, rojo con el 93 o azul con el 20.</p></section>
-<section class="card"><h2>Preguntas frecuentes</h2><details><summary>¿Es gratis?</summary><p>Sí, sin registro.</p></details><details><summary>¿Puedo poner mi número?</summary><p>Sí, en el campo Dorsal (elige la decoración «Dorsal MotoGP»).</p></details><details><summary>¿Cómo lo comparto?</summary><p>Pulsa Compartir: el enlace guarda tu diseño.</p></details></section>
+<section class="card"><h2>Configurador de motos con fotos reales</h2><p>Tunea una <strong>Honda CBR1000RR-R SP, una Yamaha YZF-R1 o una BMW S 1000 RR</strong> sobre fotos reales: cambia el color del carenado, el segundo color de los detalles (en la Honda, el azul), el acabado y el ambiente, y <strong>cambia el logo del fabricante</strong> por NEKO MOTORS, TURBOX o el nombre que quieras.</p><p>Añade tu dorsal de MotoGP, pegatinas y texto; descarga el PNG o comparte el enlace.</p><h3>Ideas</h3><ul><li>CBR en negro con detalles dorados y dorsal 93.</li><li>R1 en rojo con ambiente noche y logo TURBOX.</li><li>S 1000 RR en blanco con pegatinas 🏁.</li></ul></section>
+<section class="card"><h2>Preguntas frecuentes</h2><details><summary>¿Son motos reales?</summary><p>Sí, fotos con licencia libre de Wikimedia Commons. Mira el autor y la licencia en los créditos.</p></details><details><summary>¿Puedo quitar el logo de Honda, Yamaha o BMW?</summary><p>Puedes taparlo con una capa de texto o de pegatina y poner una marca inventada. El logo original puede asomar si no lo cubres.</p></details><details><summary>¿Cambia el color de todo?</summary><p>Cambia el color del carenado con un tinte; llantas, cromados y piezas negras se quedan como en la foto.</p></details><details><summary>¿Es gratis?</summary><p>Sí, sin registro y desde el móvil.</p></details></section>
+<section class="card credits" id="creditos"><h2>Créditos de las fotos</h2><ul><li><strong>Honda CBR1000RR-R</strong>: foto «CBR 1000 RR-R SP 2020.jpg» de <em>Dije Soen</em>, licencia <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:CBR_1000_RR-R_SP_2020.jpg" target="_blank" rel="noopener nofollow">fuente en Wikimedia Commons</a>. Obra derivada (recoloreada y redimensionada) bajo la misma licencia.</li><li><strong>Yamaha YZF-R1</strong>: foto «2015 Yamaha YZF-R1 (OWV5) 01.JPG» de <em>Rainmaker47</em>, licencia <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:2015_Yamaha_YZF-R1_(OWV5)_01.JPG" target="_blank" rel="noopener nofollow">fuente en Wikimedia Commons</a>. Obra derivada (recoloreada y redimensionada) bajo la misma licencia.</li><li><strong>BMW S 1000 RR</strong>: foto «BMW MOTORRAD S1000RR at 50th Tokyo Motorcycle Show (2023).jpg» de <em>Ohgud.kibn7ewyu2</em>, licencia <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:BMW_MOTORRAD_S1000RR_at_50th_Tokyo_Motorcycle_Show_(2023).jpg" target="_blank" rel="noopener nofollow">fuente en Wikimedia Commons</a>. Obra derivada (recoloreada y redimensionada) bajo la misma licencia.</li></ul>
+<p class="tm">Las fotografías proceden de Wikimedia Commons y se usan según sus licencias (CC0, dominio público, CC BY o CC BY-SA). Las versiones editadas aquí son obras derivadas; si compartes una captura, mantén el crédito del autor. Los nombres de marcas y modelos reales se citan solo para identificar el modelo fotografiado (uso nominativo); este sitio no está afiliado a ningún fabricante ni los respalda. Las marcas por defecto de esta herramienta son ficticias.</p></section>
 
 </main>
 <footer><div class="wrap">
-<p>Juego/configurador gratuito para crear y compartir diseños. Las imágenes son ilustraciones; no vendemos estos productos.</p>
+<p>Configurador gratuito con fotos reales de Wikimedia Commons (ver créditos). No vendemos estos productos ni estamos afiliados a ninguna marca.</p>
 <p>🔥 <a href="https://ivanmiazoso.github.io/">Más webs gratis: juegos, configuradores y calculadoras</a> <span id="visit-count" class="hidden"></span></p>
 <p><a href="privacidad.html">Privacidad y cookies</a> · Actualizado: diciembre de 2026</p>
 </div></footer>
